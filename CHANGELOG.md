@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.1](https://github.com/mhajder/ai-response-generator/compare/v1.0.0...v1.0.1) (2026-12-24)
+
+
+### 📦 Build
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#13](https://github.com/mhajder/ai-response-generator/issues/13)) ([2525c35](https://github.com/mhajder/ai-response-generator/commit/2525c353fde265877e2823f67572b14ece0507f3))
+* **deps:** bump minimatch from 11.0.9 to 11.0.10 ([#9](https://github.com/mhajder/ai-response-generator/issues/9)) ([ed07ce0](https://github.com/mhajder/ai-response-generator/commit/ed07ce082dbf32f51d7156c340ebfab7ce9c15b2))
+
 ## [1.0.0](https://github.com/mhajder/ai-response-generator/compare/v0.1.1...v1.0.0) (2026-11-25)
 
 
