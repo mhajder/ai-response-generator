@@ -100,7 +100,7 @@ repos:
         args: [--hidden, --no-ignore, --force-exclude]
 
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.20.1
+    rev: v4.20.6
     hooks:
       - id: commitizen
       - id: commitizen-branch
